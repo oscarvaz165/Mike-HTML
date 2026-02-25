@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Registro de Préstamos - Grupo 302</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+        .formulario{
+            width: 420px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .campo{
+            margin-bottom: 12px;
+        }
+        label{
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        button{
+            width: 100%;
+            padding: 10px;
+            background: #2c7be5;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover{
+            background: #1a5fc2;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="formulario">
+        <h2>Registro de Préstamo</h2>
+
+        <div class="campo">
+            <label for="nombre">Nombre completo</label>
+            <input type="text" id="nombre" name="nombre">
+        </div>
+
+        <div class="campo">
+            <label>Carrera</label>
+            <input type="radio" name="carrera" value="civil"> Civil  
+            <input type="radio" name="carrera" value="software"> Software  
+            <input type="radio" name="carrera" value="geo"> Geodesia  
+            <input type="radio" name="carrera" value="ipi"> Procesos Industriales  
+            <input type="radio" name="carrera" value="nano"> Nanotecnología
+        </div>
+
+        <div class="campo">
+            <label for="grupo">Grupo</label>
+            <input type="text" id="grupo" name="grupo">
+        </div>
+
+        <div class="campo">
+            <label>Tipo de usuario</label>
+            <input type="radio" name="tipo" value="alumno"> Alumno  
+            <input type="radio" name="tipo" value="profesor"> Profesor
+        </div>
+
+        <div class="campo">
+            <label for="objeto">Objeto del préstamo</label>
+            <input type="text" id="objeto" name="objeto">
+        </div>
+
+        <div class="campo">
+            <label>Fecha de préstamo</label>
+            <input type="date" name="fecha_prestamo">
+        </div>
+
+        <div class="campo">
+            <label>Hora de préstamo</label>
+            <input type="time" name="hora_prestamo">
+        </div>
+
+        <div class="campo">
+            <label>Fecha de entrega</label>
+            <input type="date" name="fecha_entrega">
+        </div>
+
+        <div class="campo">
+            <label>Hora de entrega</label>
+            <input type="time" name="hora_entrega">
+        </div>
+
+        <div class="campo">
+            <button type="submit">Registrar préstamo</button>
+        </div>
+
+    </div>
+
+</body>
+</html>
