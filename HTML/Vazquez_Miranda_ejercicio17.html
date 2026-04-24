@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<style>
+/* el cuadro gris de fondo */
+form {
+  border-radius: 5px;       /* esquinas un poco redondas */
+  background-color: #f2f2f2; /* color de fondo gris claro */
+  padding: 20px;            /* espacio para que no este pegado a la orilla */
+}
+
+/* para que los textos de label salgan arriba de los cuadros */
+label {
+  display: block;           /* ocupa todo el renglon */
+}
+
+/* estilo para los cuadros donde escribes y el de paises */
+input[type=text], select {
+  width: 100%;              /* que se estire a todo lo ancho */
+  padding: 12px;            /* que tan gordito se ve el cuadro por dentro */
+  margin: 8px 0;            /* espacio entre cada renglon */
+  display: inline-block;    /* para que se acomoden bien uno tras otro */
+  border: 1px solid #ccc;   /* borde gris clarito */
+  border-radius: 4px;       /* redondeado de las esquinas */
+  box-sizing: border-box;   /* para que no se salga del margen por el padding */
+}
+
+/* estilo del boton de enviar */
+input[type=submit] {
+  width: 100%;              /* boton largo que cubra todo */
+  background-color: red;    /* color rojo de fondo */
+  color: white;             /* letras blancas */
+  padding: 14px;            /* tamaño del boton */
+  margin: 8px 0;            /* separacion con lo de arriba */
+  border: none;             /* quitarle la linea de la orilla */
+  border-radius: 4px;       /* esquinas redondeadas */
+  cursor: pointer;          /* que salga la mano al pasar el raton */
+}
+
+/* lo que pasa cuando pones el raton sobre el boton */
+input[type=submit]:hover {
+  background-color: #45a049; /* cambia de rojo a verde */
+}
+</style>
+<body>
+
+<h2>style an html form with css</h2>
+
+<form action="/action_page.php">
+  <label for="fname">first name</label>
+  <input type="text" id="fname" name="firstname" placeholder="your name..">
+
+  <label for="lname">last name</label>
+  <input type="text" id="lname" name="lastname" placeholder="your last name..">
+
+  <label for="country">country</label>
+  <select id="country" name="country">
+    <option value="australia">australia</option>
+    <option value="canada">canada</option>
+    <option value="usa">usa</option>
+  </select>
+  
+  <input type="submit" value="submit">
+</form>
+
+</body>
+</html>
